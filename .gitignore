@@ -1,0 +1,15 @@
+# Model file (too large)
+model/
+*.h5
+
+# Uploaded images
+static/uploads/
+static/outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
